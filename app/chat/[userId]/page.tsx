@@ -521,7 +521,7 @@ function ChatRoom({
 
   return (
     <div className="flex h-full w-full flex-col bg-surface">
-      <header className="flex items-center gap-3 border-b bg-white p-3">
+      <header className="flex shrink-0 items-center gap-3 border-b bg-white p-3">
         <Link
           href="/chat"
           aria-label="Voltar às conversas"
@@ -961,7 +961,7 @@ function ChatRoom({
       <form
         ref={formRef}
         onSubmit={handleSend}
-        className="flex items-end gap-2 border-t bg-white p-3 pb-6 md:pb-3"
+        className="flex shrink-0 items-end gap-2 border-t bg-white p-3 pb-6 md:pb-3"
       >
         <div
           className={`flex min-w-0 flex-1 items-end gap-2 bg-surface px-4 py-2 text-gray-400 focus-within:ring-2 focus-within:ring-primary/30 ${

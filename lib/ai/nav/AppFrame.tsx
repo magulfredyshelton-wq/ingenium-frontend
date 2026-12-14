@@ -158,6 +158,7 @@ function Frame({
 
       {showBar && (
         <div className="fixed right-4 top-4 z-30 flex items-center gap-2 md:hidden">
+          {topIcon("/search", "Pesquisar", <IconSearch size={21} />)}
           {topIcon("/notifications", "Avisos", <IconBell size={22} />, unread)}
           {topIcon("/profile", "Perfil", <IconUserCircle size={26} />)}
         </div>
@@ -197,6 +198,7 @@ function Frame({
 
       {showBar && (
         <nav className="fixed inset-x-0 bottom-0 z-30 flex h-16 items-center border-t bg-white md:hidden">
+          {/* 2 itens | publicar | 2 itens -> o botão de publicar fica ao centro */}
           {bottomItem("/home", "Início", <IconHome size={22} />)}
           {bottomItem("/jobs", "Vagas", <IconBriefcase size={22} />)}
           <PublishFab variant="bar" />
@@ -205,7 +207,6 @@ function Frame({
             "Comunidades",
             <IconUsersGroup size={22} />,
           )}
-          {bottomItem("/search", "Pesquisar", <IconSearch size={22} />)}
           <ChatNavMenu variant="bar" badge={unreadChats.length} />
         </nav>
       )}
